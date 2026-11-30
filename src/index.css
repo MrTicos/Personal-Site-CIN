@@ -1,11 +1,11 @@
 :root {
-  color-scheme: dark;
-  --background: #0d1420;
-  --surface: #151f2e;
-  --text: #f3f6fa;
-  --muted: #b3c0d0;
-  --accent: #7de2d2;
-  --border: #354457;
+  color-scheme: light;
+  --background: #f4ecdf;
+  --surface: #fff9ef;
+  --text: #302a22;
+  --muted: #62584a;
+  --accent: #455735;
+  --border: #ccbea8;
   font-family: system-ui, sans-serif;
   color: var(--text);
   background: var(--background);
@@ -82,13 +82,13 @@ h1 {
   padding: .7rem 1rem;
   border: 1px solid var(--accent);
   border-radius: .5rem;
-  color: var(--background);
+  color: var(--surface);
   background: var(--accent);
   font-weight: 700;
   text-decoration: none;
   transition: background-color .18s, color .18s;
 }
-.button:hover { background: var(--text); }
+.button:hover { background: #35452a; }
 .button.secondary { background: transparent; color: var(--text); border-color: var(--border); }
 .button.secondary:hover { background: var(--surface); color: var(--accent); }
 
@@ -108,7 +108,7 @@ h2 { font-size: clamp(1.75rem, 4vw, 2.6rem); line-height: 1.15; letter-spacing: 
 h3 { font-size: 1.45rem; line-height: 1.2; }
 .project-grid, .about { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; }
 .project { overflow: hidden; border: 1px solid var(--border); border-radius: 1rem; background: var(--surface); }
-.project-image { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: contain; background: #090f18; }
+.project-image { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: contain; background: #e9dfcf; }
 .project-body { padding: clamp(1rem, 3vw, 1.6rem); }
 .project-body > * + *, .about p + p { margin-top: .7rem; }
 
